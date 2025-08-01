@@ -1,0 +1,12 @@
+resources:
+  pipelines:
+    mason_demo_lakeflow_pipeline:
+      name: Mason Demo Lakeflow Pipeline
+      libraries:
+        - {}
+      serverless: true
+      development: true
+      photon: true
+      schema: demo_lakeflow_pipeline
+      channel: CURRENT
+      catalog: mason_demo_catalog
